@@ -1,0 +1,916 @@
+.contact-btn {
+  background-color: #79400b;
+  color: #fff;
+  border:rgb(255, 255, 255);
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  background-color: #cdd1db;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  color: #000000;
+  border: #79400b;
+}
+
+.btn.contact-btn:hover {
+  transform: scale(1.05);
+  background-color: #4c7090 !important; /* force override */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect للكارد */
+.contact-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* رسالة النجاح */
+.alert {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: auto;
+  max-width: 500px;
+  border-radius: 8px;
+  padding: 15px 25px;
+}
+
+/* Hover effect للكارد */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect للزرار */
+.view-btn {
+  transition: all 0.3s ease;
+  background-color: rgb(120, 94, 6) !important;
+  width: 50%;
+  color: aliceblue !important;
+}
+
+.view-btn:hover {
+  transform: scale(1.05);
+  background-color: #88438d !important;
+  border: #000000 !important;
+}
+/* زرار View Details */
+.view-btn {
+  background: linear-gradient(135deg, #00d9ff, #00b8d4);
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 400;
+  font-style: italic;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: block;
+  font-size: 0.65rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.view-btn:hover {
+  background: linear-gradient(135deg, #b300ff, #9d00e8) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 15px rgba(179, 0, 255, 0.3);
+}
+
+/* عند hover */
+
+/* Fade In عند Scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover effect على كارد المنتج */
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect على زرار Shop Now */
+.btn-home {
+  background-color: #1d374e;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+  background-color: #4c7090;
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.customer-reviews h3 {
+  text-align: center;
+}
+
+.review p {
+  margin: 0;
+}
+.review h5 {
+  font-weight: 600;
+}
+.wishlist-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.2);
+}
+
+/* Footer Animations */
+.footer-section {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+}
+
+.footer-section:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.footer-section:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.footer-section:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Social Links */
+.social-icon {
+  color: #00d9ff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.social-icon:hover {
+  color: #b300ff;
+  transform: translateY(-3px);
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
+}
+
+/* Quick Links */
+.footer-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-link:hover {
+  color: #00d9ff;
+  transform: scale(1.1);
+  text-decoration: underline;
+}
+
+/* ===== ANIMATIONS ===== */
+
+/* Fade In Up Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide In Left */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slide In Right */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Bounce Effect */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Pulse Glow */
+@keyframes pulseGlow {
+  0%, 100% { 
+    box-shadow: 0 0 5px rgba(0, 217, 255, 0.3);
+  }
+  50% { 
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.7);
+  }
+}
+
+/* Rotate Effect */
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Scale Pulse */
+@keyframes scalePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* Text Shimmer */
+@keyframes shimmer {
+  0% { text-shadow: 0 0 10px rgba(0, 217, 255, 0.5); }
+  50% { text-shadow: 0 0 20px rgba(179, 0, 255, 0.8); }
+  100% { text-shadow: 0 0 10px rgba(0, 217, 255, 0.5); }
+}
+
+/* ===== APPLY ANIMATIONS ===== */
+
+/* Contact Button Animation */
+.contact-btn {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.contact-btn:active {
+  animation: bounce 0.4s ease-in-out;
+}
+
+/* Contact Card Animation */
+.contact-card {
+  animation: slideInLeft 0.7s ease-out;
+}
+
+.contact-card:hover {
+  animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+/* Product Card Animation */
+.product-card {
+  animation: slideInRight 0.7s ease-out;
+}
+
+.product-card:hover {
+  animation: scalePulse 1s ease-in-out infinite;
+}
+
+/* View Button Animation */
+.view-btn {
+  animation: fadeInUp 0.5s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.view-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left 0.3s ease;
+}
+
+.view-btn:hover::before {
+  left: 100%;
+}
+
+/* Home Button Animation */
+.btn-home {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.btn-home:hover {
+  animation: bounce 0.5s ease-in-out;
+}
+
+/* Footer Section Animation */
+.footer-section {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+}
+
+.footer-section:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.footer-section:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.footer-section:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+/* Social Icons Animation */
+.social-icon {
+  display: inline-block;
+  animation: fadeInUp 0.6s ease-out;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  animation: rotate 0.6s ease-in-out;
+}
+
+/* Footer Links Animation */
+.footer-link {
+  display: inline-block;
+  animation: fadeInUp 0.5s ease-out;
+  transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+  animation: bounce 0.4s ease-in-out;
+}
+
+/* Review Animation */
+.review {
+  animation: fadeInUp 0.7s ease-out;
+}
+
+.review:hover {
+  animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+/* Wishlist Button Animation */
+.wishlist-btn:active {
+  animation: bounce 0.3s ease-in-out;
+}
+
+/* Alert Animation */
+.alert {
+  animation: slideInLeft 0.5s ease-out;
+}
+
+/* Heading Animation */
+h3, h5 {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+h3:hover {
+  animation: shimmer 1.5s ease-in-out infinite;
+}
+
+/* Fade In Animation on Scroll */
+.fade-in.visible {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Newsletter Section Animation */
+.newsletter-section {
+  animation: slideInUp 0.8s ease-out;
+  transition: all 0.3s ease;
+}
+
+.newsletter-section:hover {
+  animation: pulseGlow 2s ease-in-out infinite;
+  transform: translateY(-5px);
+}
+
+.newsletter-section input {
+  animation: fadeInUp 0.6s ease-out;
+  transition: all 0.3s ease;
+}
+
+.newsletter-section input:focus {
+  border-color: #b300ff !important;
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.3);
+  outline: none;
+}
+
+.newsletter-section button {
+  animation: fadeInUp 0.7s ease-out;
+  transition: all 0.3s ease;
+}
+
+.newsletter-section button:hover {
+  background-color: #b300ff !important;
+  color: #fff !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(179, 0, 255, 0.4);
+}
+
+/* Stats Section Animation */
+.stats-section h4 {
+  animation: slideInUp 0.7s ease-out;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.stats-section h4:hover {
+  animation: bounce 0.6s ease-in-out;
+  text-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.stats-section p {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Slide In Up Animation */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== NAVBAR CUSTOM STYLES ===== */
+
+.navbar-custom {
+  animation: slideInDown 0.6s ease-out;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.navbar-brand-custom {
+  animation: fadeInLeft 0.5s ease-out;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand-custom:hover {
+  color: #b300ff !important;
+  text-shadow: 0 0 15px rgba(0, 217, 255, 0.5);
+  transform: scale(1.05);
+}
+
+/* Search Bar Animation */
+.search-bar-container {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.search-input {
+  animation: fadeInUp 0.6s ease-out;
+  transition: all 0.3s ease !important;
+}
+
+.search-input:focus {
+  background-color: #1a1a1a !important;
+  border-color: #b300ff !important;
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.3) !important;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #808080;
+}
+
+/* Nav Links Animation */
+.nav-link-custom {
+  animation: fadeInRight 0.7s ease-out;
+  position: relative;
+}
+
+.nav-link-custom:hover {
+  color: #00d9ff !important;
+  transform: translateY(-2px);
+}
+
+/* Icon Buttons Animation */
+.icon-btn {
+  animation: fadeInRight 0.8s ease-out;
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover {
+  color: #b300ff !important;
+  transform: scale(1.2) rotate(5deg);
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.4);
+}
+
+/* Mobile Navigation Animation */
+.navbar-links-mobile {
+  animation: slideInDown 0.4s ease-out;
+}
+
+.nav-link-mobile {
+  animation: fadeInLeft 0.5s ease-out;
+  transition: all 0.3s ease !important;
+}
+
+.nav-link-mobile:hover {
+  background-color: #252525;
+  color: #00d9ff !important;
+  padding-left: 20px !important;
+}
+
+/* Mobile Toggle Animation */
+.mobile-toggle {
+  animation: fadeInRight 0.6s ease-out;
+  transition: all 0.3s ease;
+}
+
+.mobile-toggle:hover {
+  transform: rotate(90deg) scale(1.1);
+  color: #b300ff !important;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Cart Button Animations */
+.cart-btn {
+  animation: fadeInUp 0.7s ease-out;
+  transition: all 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #b300ff !important;
+  color: #fff !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.4);
+}
+
+.cart-btn-secondary {
+  animation: fadeInUp 0.8s ease-out;
+  transition: all 0.3s ease;
+}
+
+.cart-btn-secondary:hover {
+  background-color: #00d9ff !important;
+  color: #1a1a1a !important;
+  transform: translateX(-5px);
+}
+
+.cart-btn-checkout {
+  animation: fadeInUp 0.9s ease-out;
+  transition: all 0.3s ease;
+}
+
+.cart-btn-checkout:hover {
+  background-color: #b300ff !important;
+  transform: translateX(5px);
+  box-shadow: 0 0 15px rgba(179, 0, 255, 0.4);
+}
+
+/* ===== GOOGLE FONTS IMPORT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+/* ===== GLOBAL TYPOGRAPHY ===== */
+* {
+  font-family: 'Montserrat', 'Raleway', sans-serif;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #d0d0d0;
+  background-color: #050505;
+  letter-spacing: 0.5px;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.3px;
+  font-style: italic;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  font-style: italic;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  font-style: italic;
+}
+
+h3 {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  font-style: italic;
+}
+
+h4 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
+h5 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
+h6 {
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* ===== TEXT VARIANTS ===== */
+.text-hero {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #b8b8b8;
+  line-height: 1.8;
+  letter-spacing: 0.4px;
+  font-style: italic;
+}
+
+.text-accent {
+  font-family: 'Montserrat', sans-serif;
+  color: #00d9ff;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+.text-accent-purple {
+  font-family: 'Montserrat', sans-serif;
+  color: #b300ff;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+/* ===== BUTTONS ===== */
+.btn, button, a[class*="btn"] {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-style: italic;
+  padding: 8px 20px !important;
+  border-radius: 6px !important;
+}
+
+.btn-sm {
+  padding: 6px 15px !important;
+  font-size: 0.75rem !important;
+}
+
+.btn-lg {
+  padding: 10px 25px !important;
+  font-size: 0.9rem !important;
+}
+
+.hero-btn {
+  padding: 12px 35px !important;
+  font-size: 0.9rem !important;
+}
+
+.view-btn {
+  padding: 8px 16px !important;
+  font-size: 0.8rem !important;
+}
+
+.cart-btn, .cart-btn-checkout, .cart-btn-continue {
+  padding: 10px 25px !important;
+  font-size: 0.85rem !important;
+}
+
+/* ===== LINKS ===== */
+a {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+p {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.3px;
+}
+
+/* ===== UTILITY CLASSES ===== */
+.fw-300 { font-weight: 300; }
+.fw-400 { font-weight: 400; }
+.fw-500 { font-weight: 500; }
+.fw-600 { font-weight: 600; }
+
+.ls-1 { letter-spacing: 0.5px; }
+.ls-2 { letter-spacing: 1px; }
+.ls-3 { letter-spacing: 1.5px; }
+
+.text-uppercase { text-transform: uppercase; }
+.text-italic { font-style: italic; }
+.text-light { font-weight: 300; }
+
+/* ===== REMOVE WHITE BACKGROUNDS ===== */
+body, html {
+  background-color: #050505 !important;
+}
+
+.container {
+  background-color: transparent !important;
+}
+
+/* Remove Bootstrap white backgrounds */
+.bg-light, .bg-white {
+  background-color: #050505 !important;
+  color: #e0e0e0 !important;
+}
+
+.card {
+  background-color: #0d0d0d !important;
+  border-color: #1a1a1a !important;
+  color: #e0e0e0 !important;
+}
+
+.card-body {
+  background-color: #0d0d0d !important;
+}
+
+.card-header {
+  background-color: #1a1a1a !important;
+  border-color: #2a2a2a !important;
+}
+
+.form-control, .form-select {
+  background-color: #1a1a1a !important;
+  border-color: #00d9ff !important;
+  color: #e0e0e0 !important;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #252525 !important;
+  border-color: #b300ff !important;
+  color: #e0e0e0 !important;
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.2) !important;
+}
+
+.form-control::placeholder {
+  color: #666 !important;
+}
+
+/* Remove Bootstrap shadows on light elements */
+.shadow, .shadow-sm {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Buttons */
+.btn-secondary, .btn-light {
+  background-color: #1a1a1a !important;
+  border-color: #00d9ff !important;
+  color: #e0e0e0 !important;
+}
+
+.btn-secondary:hover, .btn-light:hover {
+  background-color: #00d9ff !important;
+  color: #000 !important;
+  border-color: #00d9ff !important;
+}
+
+/* Tables */
+.table {
+  color: #e0e0e0 !important;
+  border-color: #1a1a1a !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #0f0f0f !important;
+}
+
+.table-hover > tbody > tr:hover {
+  background-color: #1a1a1a !important;
+}
+
+/* Navbar and Alert backgrounds */
+.navbar {
+  background-color: #1a1a1a !important;
+}
+
+.alert {
+  background-color: #1a1a1a !important;
+  border-color: #00d9ff !important;
+  color: #e0e0e0 !important;
+}
+
+.alert-warning {
+  background-color: #1a3a3a !important;
+  border-color: #b300ff !important;
+  color: #e0e0e0 !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background-color: #1a1a1a !important;
+  border-color: #00d9ff !important;
+}
+
+.dropdown-item {
+  color: #e0e0e0 !important;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+  background-color: #252525 !important;
+  color: #00d9ff !important;
+}
+
+/* Modal */
+.modal-content {
+  background-color: #1a1a1a !important;
+  border-color: #00d9ff !important;
+}
+
+.modal-header {
+  border-color: #2a2a2a !important;
+}
